@@ -1,3 +1,8 @@
+/**
+ * 範例頁：登入
+ * 示範設計系統 tokens：colors（颜色）、spacing（間距）
+ * 對應 stories：design-system/tokens/Tokens.stories.tsx
+ */
 import { LockOutlined, UserOutlined } from '@ant-design/icons';
 import { history, useModel } from '@umijs/max';
 import { Alert, Button, Card, Form, Input, Typography } from 'antd';

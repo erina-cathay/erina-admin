@@ -1,3 +1,8 @@
+/**
+ * 範例頁：儀表板
+ * 示範設計系統元件：PageHeader、StatCard、StatusTag
+ * 對應 stories：design-system/components/{PageHeader,StatCard,StatusTag}.stories.tsx
+ */
 import {
   CheckCircleOutlined,
   LoginOutlined,

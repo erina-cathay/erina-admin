@@ -1,3 +1,8 @@
+/**
+ * 範例頁：角色與權限
+ * 示範設計系統元件：PageHeader、StatusTag
+ * 對應 stories：design-system/components/{PageHeader,StatusTag}.stories.tsx
+ */
 import {
   KeyOutlined,
   LockOutlined,

@@ -1,3 +1,9 @@
+/**
+ * 範例頁：使用者管理（CRUD + 批次 + 過濾的完整範例）
+ * 示範設計系統元件：PageHeader、DataTable、AvatarUser、StatusTag、
+ *                  BulkActionBar、DateRangeFilter、EmptyState
+ * 對應 stories：design-system/components/*.stories.tsx
+ */
 import {
   DeleteOutlined,
   EditOutlined,
