@@ -111,26 +111,39 @@ npm run storybook
 
 ## 4. 日常工作流：用 Claude Code 做新畫面
 
-這個專案是設計成讓你**貼 PRD 進 Claude Code、用中文討論、即時看效果**。完整流程：
+這個專案是設計成讓你**貼 PRD 進 Claude Code、用中文討論、即時看效果**。
+
+### 🔑 黃金法則：**同時開三個終端機分頁**
+
+| 分頁 | 指令 | 角色 | 要不要讓它一直開著 |
+|------|------|------|--------------------|
+| **A** | `npm run dev` | 主畫面 server（localhost:8000） | ✅ 整天開著 |
+| **B** | `npm run storybook` | 元件展示 server（localhost:6006） | ✅ 整天開著（看元件用） |
+| **C** | `claude` | 跟 AI 對話 | ✅ 整天開著 |
+
+> 沒跑 A，瀏覽器會看到「無法連線」。
+> 沒跑 C，沒 AI 可以幫你寫畫面。
+
+打開分頁的方法（macOS Terminal）：`Cmd + T`。每個分頁都先 `cd` 到專案：
+```bash
+cd ~/projects/erina-admin
+```
 
 ### 4.1 開始一個新需求
 
-1. 打開終端機，`cd` 到專案資料夾：
-   ```bash
-   cd ~/projects/erina-admin
-   ```
-2. 啟動 Claude Code：
-   ```bash
-   claude
-   ```
-3. 把 PRD（需求說明）整段貼進對話框送出。例如：
-   > 我要在「使用者管理」頁加一個 CSV 匯入按鈕，按了之後跳出一個對話框讓使用者選檔，匯入成功後 toast 顯示成功筆數。
+**前提：分頁 A、B、C 都已經跑起來了。**
+
+在分頁 C（`claude`）的對話框，把 PRD（需求說明）整段貼進去送出。例如：
+
+> 我要在「使用者管理」頁加一個 CSV 匯入按鈕，按了之後跳出一個對話框讓使用者選檔，匯入成功後 toast 顯示成功筆數。
+
+📌 **小技巧**：開頭可以加一句「請參考 `src/pages/admin/users.tsx` 的結構，使用設計系統元件」，Claude 就會用既有風格寫，不會自己亂發明。
 
 ### 4.2 看效果、給回饋
 
-Claude 會改檔案後，**回到瀏覽器**重新整理就能看到新畫面（dev server 會自動 hot reload）。
+Claude 改完檔案後，**切回瀏覽器**（已經打開的 `localhost:8000`），畫面會自動 reload，不用按 F5。
 
-不滿意的地方直接用中文跟 Claude 說：
+不滿意的地方，直接回到分頁 C 用中文跟 Claude 說：
 
 > 「按鈕的位置太靠右，請放在『新增使用者』按鈕的左邊」
 > 「Toast 顏色用品牌綠，不要 antd 預設的綠」
@@ -142,13 +155,36 @@ Claude 會改檔案後，**回到瀏覽器**重新整理就能看到新畫面（
 
 > 「幫我把這次的修改 commit，然後開一個 PR」
 
-Claude 會幫你跑 `git`、`gh pr create` 等指令。第一次跑 `gh` 需要登入 GitHub：
+Claude 會幫你跑 `git`、`gh pr create` 等指令。**第一次**跑 `gh` 需要登入 GitHub：
 
 ```bash
 gh auth login
 ```
 
-跟著畫面操作（選 GitHub.com → HTTPS → 用瀏覽器登入）。
+跟著畫面操作（選 GitHub.com → HTTPS → 用瀏覽器登入）。登入只要做一次，之後 Claude 就能自動推 PR。
+
+### 4.4 流程懶人包
+
+```
+第一次（一次性，30 分鐘）
+─────────────────────────
+裝 brew → 裝 node + git → 裝 claude → gh auth login
+git clone … → cd … → npm install
+
+每次開工（5 秒）
+─────────────────────────
+分頁 A：npm run dev
+分頁 B：npm run storybook
+分頁 C：claude
+
+每個需求（3 步循環）
+─────────────────────────
+1. 在 C 貼 PRD
+2. 切瀏覽器看 A（自動 reload）
+3. 不滿意 → 回 C 用中文講
+
+完成 → 在 C 說「幫我 commit 開 PR」
+```
 
 ---
 
