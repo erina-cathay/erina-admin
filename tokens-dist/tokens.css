@@ -1,0 +1,132 @@
+/**
+ * Erina Admin — design tokens
+ * Auto-generated from src/design-system/tokens/source.css
+ * Run: npm run build:tokens
+ *
+ * Usage:
+ *   <link rel="stylesheet" href="tokens.css">
+ *   <html data-palette="blue" data-theme="dark"> ← optional
+ *
+ *   .my-button { background: var(--brand-7); color: var(--neutral-white); }
+ */
+
+:root {
+  /* === Colors (default = green palette) === */
+  --neutral-1: #FCFCFC;
+  --neutral-2: #F5F5F5;
+  --neutral-3: #E9E9E9;
+  --neutral-4: #BDBDBD;
+  --neutral-5: #A8A8A8;
+  --neutral-6: #929292;
+  --neutral-7: #808080;
+  --neutral-8: #666666;
+  --neutral-9: #525252;
+  --neutral-10: #3D3D3D;
+  --neutral-11: #292929;
+  --brand-1: #F4FBF8;
+  --brand-2: #EAFCF0;
+  --brand-3: #D5F9E2;
+  --brand-4: #AAEEC4;
+  --brand-5: #55CC89;
+  --brand-6: #2BB56C;
+  --brand-7: #00994E;
+  --brand-8: #008644;
+  --brand-9: #00733B;
+  --brand-10: #006031;
+  --brand-11: #004D27;
+  --success-1: #F4FBF8;
+  --success-2: #EAFCF0;
+  --success-3: #D5F9E2;
+  --success-4: #AAEEC4;
+  --success-5: #55CC89;
+  --success-6: #2BB56C;
+  --success-7: #00994E;
+  --success-8: #008644;
+  --success-9: #00733B;
+  --success-10: #006031;
+  --success-11: #004D27;
+  --warning-1: #FFFAF4;
+  --warning-2: #FFF4EA;
+  --warning-3: #FFEAD5;
+  --warning-4: #FFD4AA;
+  --warning-5: #FFA755;
+  --warning-6: #F3902B;
+  --warning-7: #DE7800;
+  --warning-8: #C26900;
+  --warning-9: #A75A00;
+  --warning-10: #8B4B00;
+  --warning-11: #6F3C00;
+  --error-1: #FFF4F4;
+  --error-2: #FFEAEA;
+  --neutral-white: #FFFFFF;
+  --neutral-black: #000000;
+  --error-3: #FFD5D5;
+  --error-4: #FFAAAA;
+  --error-5: #FF555C;
+  --error-6: #F53540;
+  --error-7: #E21D28;
+  --error-8: #C61923;
+  --error-9: #AA161E;
+  --error-10: #8D1219;
+  --error-11: #710F14;
+  
+  /* === Spacing === */
+  --spacing-xxs: 4px;
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+  
+  /* === Radius === */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+  
+  /* === Typography === */
+  --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Helvetica Neue", Arial, sans-serif;
+  --font-family-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-h3: 24px;
+  --font-size-h2: 30px;
+  --font-size-h1: 38px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+}
+
+[data-palette="blue"] {
+  --brand-1: #F4F9FF;
+  --brand-2: #EBF4FC;
+  --brand-3: #D7E8F9;
+  --brand-4: #AAD2FF;
+  --brand-5: #55A4FC;
+  --brand-6: #2B8DED;
+  --brand-7: #1176D9;
+  --brand-8: #0F67BE;
+  --brand-9: #0D59A3;
+  --brand-10: #0B4A88;
+  --brand-11: #093B6D;
+}
+
+[data-palette="purple"] {
+  --brand-1: #F4F6FF;
+  --brand-2: #F0F2FD;
+  --brand-3: #E1E5FA;
+  --brand-4: #C3CAF5;
+  --brand-5: #758AFD;
+  --brand-6: #5E74F1;
+  --brand-7: #4A61E2;
+  --brand-8: #4155C6;
+  --brand-9: #3849AA;
+  --brand-10: #2E3D8D;
+  --brand-11: #253171;
+}
